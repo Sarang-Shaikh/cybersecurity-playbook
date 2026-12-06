@@ -1,5 +1,6 @@
 # :shield: Cybersecurity Playbook
 
+[![Docs check](https://github.com/Sarang-Shaikh/cybersecurity-playbook/actions/workflows/docs-check.yml/badge.svg)](https://github.com/Sarang-Shaikh/cybersecurity-playbook/actions/workflows/docs-check.yml)
 ![Chapters](https://img.shields.io/badge/chapters-6-0F766E?style=flat-square)
 ![Requirements](https://img.shields.io/badge/security%20requirements-60-2563EB?style=flat-square)
 ![Scope](https://img.shields.io/badge/scope-defensive-475569?style=flat-square)
