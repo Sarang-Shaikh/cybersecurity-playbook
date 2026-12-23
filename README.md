@@ -56,6 +56,12 @@ Frameworks are revised. Work from the official current text when it matters.
 
 This playbook is for building and running secure products. It contains no attack tooling and no exploitation guidance. It is not legal advice: breach notification and privacy duties differ by country and sector.
 
+## Articles
+
+| Article | What it covers |
+|---|---|
+| :memo: [Indirect prompt injection, explained for product managers](articles/indirect-prompt-injection-for-product-managers.md) | The 3-ingredient risk test, what does not work, and the requirements that limit the damage when a model is fooled |
+
 ## Related
 
 - [ba-systems-toolkit](https://github.com/Sarang-Shaikh/ba-systems-toolkit): red team checklist, AI risk controls and requirements templates
