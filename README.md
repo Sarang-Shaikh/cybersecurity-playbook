@@ -52,6 +52,10 @@ Cybersecurity for product teams. It turns security frameworks into requirements 
 
 Frameworks are revised. Work from the official current text when it matters.
 
+## Glossary
+
+:book: [Glossary](glossary.md): 60 terms in plain language, each linked to the chapter where it is used.
+
 ## Scope and limits
 
 This playbook is for building and running secure products. It contains no attack tooling and no exploitation guidance. It is not legal advice: breach notification and privacy duties differ by country and sector.
